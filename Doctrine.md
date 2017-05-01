@@ -168,5 +168,5 @@ php public/index.php orm:validate-schema
 ![validate schema](https://github.com/FlorenceColas/warehouse/tree/master/images/validate_schema.png)
 ![validate schema not sync](https://github.com/FlorenceColas/warehouse/tree/master/images/validate-schema-not-sync.png)
 ![validate schema without db](https://github.com/FlorenceColas/warehouse/tree/master/images/validate_schema_without_db.png)
-
+[[https://github.com/FlorenceColas/warehouse/tree/master/images/validate_schema_without_db.png]]
 ### Data persistence
