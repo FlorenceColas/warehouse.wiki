@@ -146,7 +146,7 @@ First of all, the schema has to be existing in MySQL. To create the tables (base
 ```
 php public/index.php orm:schema-tool:create
 ```
-![create schema](https://github.com/FlorenceColas/warehouse/tree/master/images/create_schema.png)
+![create schema](https://github.com/FlorenceColas/warehouse/raw/master/images/create_schema.png)
 
 4. Schema update
 
@@ -154,7 +154,7 @@ In case of modification in the entities, the schema can be synchronized with the
 ```
 php public/index.php orm:schema-tool:update --force
 ```
-![update schema](https://github.com/FlorenceColas/warehouse/tree/master/images/update_schema.png)
+![update schema](https://github.com/FlorenceColas/warehouse/raw/master/images/update_schema.png)
 
 
 5. Schema validation
@@ -165,9 +165,8 @@ To validate the schema, run the following command:
 ```
 php public/index.php orm:validate-schema
 ```
-![validate schema](https://github.com/FlorenceColas/warehouse/tree/master/images/validate_schema.png)
-![validate schema not sync](https://github.com/FlorenceColas/warehouse/tree/master/images/validate-schema-not-sync.png)
-![validate schema without db](https://github.com/FlorenceColas/warehouse/tree/master/images/validate_schema_without_db.png)
+![validate schema](https://github.com/FlorenceColas/warehouse/raw/master/images/validate_schema.png)
+![validate schema not sync](https://github.com/FlorenceColas/warehouse/raw/master/images/validate-schema-not-sync.png)
 ![validate schema without db](https://github.com/FlorenceColas/warehouse/raw/master/images/validate_schema_without_db.png)
 
 ### Data persistence
