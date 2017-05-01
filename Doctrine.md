@@ -22,7 +22,7 @@ return [
 
 The data are stored in a MySQL database. Warehouse project uses Doctrine which allows to generate the database schema using the entities annotations (available in [\module\Warehouse\src\Warehouse\Entity](module/Warehouse/src/Warehouse/Entity/)). 
 
-:heavy_exclamation_mark: __It is discourage to do these commands in a production environment. __
+:heavy_exclamation_mark: **It is discourage to do these commands in a production environment.**
 
 To generate the schema, Doctrine needs to know the settings to connect the database. They are listed in the application configuration files:
 
