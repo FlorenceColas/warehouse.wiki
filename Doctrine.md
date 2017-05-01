@@ -20,9 +20,9 @@ return [
 
 1. Doctrine settings
 
-The data are stored in a MySQL database. Warehouse project uses Doctrine which allows to generate the database schema using the entities annotations (available in [\module\Warehouse\src\Warehouse\Entity](module/Warehouse/src/Warehouse/Entity/)). 
+The data are stored in a MySQL database. Warehouse project uses Doctrine which allows to generate the database schema using the entities annotations (available in [\module\Warehouse\src\Warehouse\Entity](https://github.com/FlorenceColas/warehouse/tree/master/module/Warehouse/src/Warehouse/Entity)). 
 
-:heavy_exclamation_mark: **It is discourage to do these commands in a production environment.**
+:heavy_exclamation_mark: **It is discourage to do these commands in a production environment.** :heavy_exclamation_mark:
 
 To generate the schema, Doctrine needs to know the settings to connect the database. They are listed in the application configuration files:
 
@@ -146,7 +146,7 @@ First of all, the schema has to be existing in MySQL. To create the tables (base
 ```
 php public/index.php orm:schema-tool:create
 ```
-![create schema](/images/create_schema.png)
+![create schema](https://github.com/FlorenceColas/warehouse/images/create_schema.png)
 
 4. Schema update
 
@@ -154,7 +154,7 @@ In case of modification in the entities, the schema can be synchronized with the
 ```
 php public/index.php orm:schema-tool:update --force
 ```
-![update schema](/images/update_schema.png)
+![update schema](https://github.com/FlorenceColas/warehouse/images/update_schema.png)
 
 
 5. Schema validation
@@ -165,8 +165,8 @@ To validate the schema, run the following command:
 ```
 php public/index.php orm:validate-schema
 ```
-![validate schema](/images/validate_schema.png)
-![validate schema not sync](/images/validate-schema-not-sync.png)
-![validate schema without db](/images/validate_schema_without_db.png)
+![validate schema](https://github.com/FlorenceColas/warehouse/images/validate_schema.png)
+![validate schema not sync](https://github.com/FlorenceColas/warehouse/images/validate-schema-not-sync.png)
+![validate schema without db](https://github.com/FlorenceColas/warehouse/images/validate_schema_without_db.png)
 
 ### Data persistence
