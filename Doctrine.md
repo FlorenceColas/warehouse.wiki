@@ -183,7 +183,6 @@ Here is the syntax to read a specific record in the database (i.e. the recipe wi
 
 ```php
 $em = $this->getServiceLocator()->get('doctrine.entitymanager.orm_default');
-
 $recipe = $em->getRepository('Warehouse\Entity\Recipe')->findByRecipeId(3);
 ```
 
