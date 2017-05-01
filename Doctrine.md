@@ -169,4 +169,44 @@ php public/index.php orm:validate-schema
 ![validate schema not sync](https://github.com/FlorenceColas/warehouse/raw/master/images/validate-schema-not-sync.png)
 ![validate schema without db](https://github.com/FlorenceColas/warehouse/raw/master/images/validate_schema_without_db.png)
 
-### Data persistence
+### Data reading and persistence
+
+Annotations allow to simplify the handling of tables, entities, forms and validations in ZF2.
+
+1. Read
+
+First of all, the entity needs a corresponding repository class. This class will contains functions like `findById`. 
+
+The repository class is not absolutely needed if you only have `findBy` queries, but as soon as you have to include a `where` or `order` statement, it is mandatory. Take a look to the repository folder [here](https://github.com/FlorenceColas/warehouse/tree/master/module/Warehouse/src/Warehouse/Repository).
+
+Here is the syntax to read a specific record in the database (i.e. the recipe with id = 3):
+
+```php
+$em = $this->getServiceLocator()->get('doctrine.entitymanager.orm_default');
+
+$recipe = $em->getRepository('Warehouse\Entity\Recipe')->findByRecipeId(3);
+```
+
+That's it. Then you just have to bind to the form and all the fields will be filled in automatically with data.
+
+```php
+$form->bind($recipe[0]);
+```
+
+2. Create / Update
+
+To create or update a record, you have to use `persist` function. Don't forget to terminate with `flush` function to confirm the action.
+
+```php
+$em->persist($recipe);
+$em->flush();
+```
+
+3. Delete
+
+To delete a record, you have to use `remove` function. Don't forget to terminate with `flush` function to confirm the action.
+
+```php
+$em->remove($recipe);
+$em->flush();
+```
