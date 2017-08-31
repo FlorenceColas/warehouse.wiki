@@ -115,5 +115,5 @@ Otherwise, the session expiration time is updated:
 $this->getStorage()->setAuthenticationExpirationTime();
 ```
 
-The session timeout (in seconds) is the `authentication_expiration_time` setting.
+The session timeout (in seconds) is the `authentication_expiration_time` setting in the `session.config.php` file.
 
