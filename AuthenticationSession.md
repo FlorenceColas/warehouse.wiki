@@ -84,7 +84,7 @@ A new factory named `Application\Model\MyAuthStorage` is defined in the `module.
 ```php
         'factories' => [
             'Application\Model\MyAuthStorage' => function($sm){
-                $authSessionStorage = new MyAuthStorage('cyclolog');
+                $authSessionStorage = new MyAuthStorage('warehouse');
                 $config = $sm->get('config');
                 $authSessionStorage->setAllowedIdleTimeInSeconds($config['session']['config']['authentication_expiration_time']);
                 return $authSessionStorage;
