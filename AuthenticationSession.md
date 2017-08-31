@@ -102,7 +102,7 @@ $this->setStorage($this->getStorage());
 
 ### Timeout
 
-Each time the user makes an action on the application, the system controls the session has not be ended. If it is the case, the application is automatically redirected to the login page with a "Timeout" message and the session content is clear:
+Each time the user makes an action on the application, the system controls the session has not be ended (using the `sessionIsValid()` function of the service). If it is the case, the application is automatically redirected to the login page with a "Timeout" message and the session content is clear:
 
 ```php
 $session = new Container('warehouse');
