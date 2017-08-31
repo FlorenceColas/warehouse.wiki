@@ -75,7 +75,22 @@ The session settings are defined in `session.config.php`:
 
 ## Storage
 
-To store information in the session, I have decided to use the `Zend\Session\Container` linked to the authentication service.
+To store information in the session, I have decided to use the `Zend\Session\Container` linked to the authentication service storage.
+
+A model named `MyAuthStorage` has been defined to specify the content of the storage (available in [\module\Application\src\Application\Model](module/Application/src/Application/Model/)).
+
+A new factory named `Application\Model\MyAuthStorage` is defined in the `module.config.php` file. It initializes the storage model.
+
+```php
+        'factories' => [
+            'Application\Model\MyAuthStorage' => function($sm){
+                $authSessionStorage = new MyAuthStorage('cyclolog');
+                $config = $sm->get('config');
+                $authSessionStorage->setAllowedIdleTimeInSeconds($config['session']['config']['authentication_expiration_time']);
+                return $authSessionStorage;
+            },
+        ],
+```
 
 For example to store the logon name in the session, use the following syntax:
 
